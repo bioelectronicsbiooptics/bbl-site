@@ -424,7 +424,7 @@ export const courseMIE = {
     { no: 12, en: "Decoding and File Recovery", ko: "디코딩과 원본 파일 복원", topicsEn: "Clustering · consensus · inner/outer ECC · hash verification", topicsKo: "4주차 FASTA → noisy FASTQ · consensus · RS · XOR · 원본 byte 비교", materials: [{ en: "Lab 12 · Download noisy FASTQ and recover your Week 4 file", ko: "12주차 실습 · 내 noisy FASTQ 받기 → Decoding.m으로 원본 복원", href: "../courses/molecular-information-engineering/week12/fastq/index.html" }] },
     { no: 13, en: "k-mers and Fast NGS-Based Decoding", ko: "k-mer와 고속 NGS 기반 디코딩", topicsEn: "k-mer index · sketches · fast index scanning", topicsKo: "k-mer index · sketch · 고속 index scanning", materials: [] },
     { no: 14, en: "AI for Fast DNA Data Recovery", ko: "인공지능과 초고속 DNA 데이터 복원", topicsEn: "ML decoding · deep-learning basecalling · iSCAN", topicsKo: "ML 디코딩 · 딥러닝 basecalling · iSCAN", materials: [] },
-    { no: 15, en: "Applications, System Integration and Outlook", ko: "응용, 시스템 통합과 미래 전망", topicsEn: "Cultural heritage · medical data · DNA-of-Things · final project · final exam", topicsKo: "문화유산 · 의료 데이터 · DNA-of-Things · 최종 프로젝트 · 기말고사", materials: [{ en: "Final Exam · key points for the post-midterm range (HTML)", ko: "기말고사 (Final Exam) · 중간고사 이후 범위 주제별 정리 (HTML)", href: "../courses/molecular-information-engineering/week15/final-exam.html" }] },
+    { no: 15, en: "Final Exam", ko: "기말고사", topicsEn: "Post-midterm range · key points by topic", topicsKo: "중간고사 이후 범위 · 주제별 정리", materials: [{ en: "Final Exam review · key points by topic (HTML)", ko: "기말고사 대비 정리 · 주제별 핵심 (HTML)", href: "../courses/molecular-information-engineering/week15/final-exam.html" }] },
   ],
 };
 
