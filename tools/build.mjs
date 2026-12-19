@@ -10,6 +10,7 @@ import {
   site, pages, ui, researchAreas, publications,
   members, positions, courses, courseMIE, contactInfo,
 } from "./content.mjs";
+import { seoHead, pubLinks, renderSitemap, renderRobots, renderLlmsTxt, orgJsonLd, pubsJsonLd, citationMeta } from "./seo.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const fileFor = (key) => pages.find((p) => p.key === key).file;
@@ -59,7 +60,7 @@ function helixSVG() {
 }
 
 /* ---------------- Layout ---------------- */
-function head(lang, pageKey, titleText, desc) {
+function head(lang, pageKey, titleText, desc, file, extraHead = "") {
   const AP = "../assets";
   return `<!DOCTYPE html>
 <html lang="${lang}" dir="ltr">
@@ -68,9 +69,8 @@ function head(lang, pageKey, titleText, desc) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${titleText}</title>
 <meta name="description" content="${desc}">
-<meta property="og:title" content="${titleText}">
-<meta property="og:description" content="${desc}">
-<meta property="og:type" content="website">
+${seoHead(lang, titleText, desc, file)}
+${extraHead}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
@@ -155,8 +155,8 @@ function footer(lang) {
 </footer>`;
 }
 
-function layout(lang, pageKey, titleText, desc, body, fileOverride) {
-  return `${head(lang, pageKey, titleText, desc)}
+function layout(lang, pageKey, titleText, desc, body, fileOverride, extraHead = "") {
+  return `${head(lang, pageKey, titleText, desc, fileOverride || fileFor(pageKey), extraHead)}
 <body>
 ${header(lang, pageKey, fileOverride)}
 <main>
@@ -200,8 +200,8 @@ function renderHome(lang) {
 
   const foundryList = u.foundry.list.map((x) => `<li>${I.check}<span>${x}</span></li>`).join("");
 
-  const titleEl = (p) => p.link ? `<a class="pub__link" href="${p.link}" target="_blank" rel="noopener">${p.title}</a>` : p.title;
-  const more = (p) => p.link ? `<a class="pub__more" href="${p.link}" target="_blank" rel="noopener">${u.cta.readMore} ↗</a>` : "";
+  const titleEl = (p) => { const h = p.link || pubLinks(p).primary; return h ? `<a class="pub__link" href="${h}" target="_blank" rel="noopener">${p.title}</a>` : p.title; };
+  const more = (p) => pubLinks(p, u.cta.readMore).html;
   const featured = publications.filter((p) => p.featured).slice(0, 4).map((p) => `
   <li class="pub">
     <span class="pub__year">${p.year}</span>
@@ -276,7 +276,7 @@ function renderHome(lang) {
 </section>`;
 
   const title = `${site.nameShort} — ${site.tagline[lang]}`;
-  return layout(lang, "index", title, site.tagline[lang] + " · " + site.dept[lang], body);
+  return layout(lang, "index", title, site.tagline[lang] + " · " + site.dept[lang], body, undefined, orgJsonLd(lang, true) + "\n" + pubsJsonLd(lang, true));
 }
 
 function renderResearch(lang) {
@@ -313,8 +313,9 @@ function renderPublications(lang) {
     `<button class="chip${i === 0 ? " is-active" : ""}" data-filter="${f.key}">${f.label}</button>`).join("");
   const items = publications.map((p) => {
     const badge = p.featured ? `<span class="pub__badge">${p.featured}</span>` : `<span></span>`;
-    const titleEl = p.link ? `<a class="pub__link" href="${p.link}" target="_blank" rel="noopener">${p.title}</a>` : p.title;
-    const more = p.link ? `<a class="pub__more" href="${p.link}" target="_blank" rel="noopener">${u.cta.readMore} ↗</a>` : "";
+    const h = p.link || pubLinks(p).primary;
+    const titleEl = h ? `<a class="pub__link" href="${h}" target="_blank" rel="noopener">${p.title}</a>` : p.title;
+    const more = pubLinks(p, u.cta.readMore).html;
     return `<li class="pub" data-topics="${p.topics.join(" ")}">
     <span class="pub__year">${p.year}</span>
     <div class="pub__body"><h4>${titleEl}</h4><div class="pub__authors">${p.authors}</div><span class="pub__venue">${p.venue}</span> ${more}</div>
@@ -329,7 +330,8 @@ function renderPublications(lang) {
     <p style="margin-top:30px;color:var(--ink-3);font-size:.9rem">${lang === "en" ? "Full list on" : "전체 목록은"} <a href="${site.scholar}" target="_blank" rel="noopener">Google Scholar</a>.</p>
   </div>
 </section>`;
-  return layout(lang, "publications", `${u.pubPage.title} — ${site.nameShort}`, u.pubPage.desc || site.tagline[lang], body);
+  const extra = orgJsonLd(lang, false) + "\n" + pubsJsonLd(lang) + "\n" + citationMeta();
+  return layout(lang, "publications", `${u.pubPage.title} — ${site.nameShort}`, u.pubPage.desc || site.tagline[lang], body, undefined, extra);
 }
 
 function renderMembers(lang) {
@@ -526,7 +528,15 @@ function renderRoot() {
 <head>
 <meta charset="utf-8">
 <title>${site.nameShort} — ${site.nameFull.en}</title>
-<link rel="canonical" href="en/index.html">
+<link rel="canonical" href="${site.url}/">
+<meta name="description" content="${site.tagline.en}">
+<meta property="og:title" content="${site.nameShort} — ${site.nameFull.en}">
+<meta property="og:description" content="${site.tagline.en}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${site.url}/">
+<link rel="alternate" hreflang="en" href="${site.url}/en/index.html">
+<link rel="alternate" hreflang="ko" href="${site.url}/ko/index.html">
+<link rel="alternate" hreflang="x-default" href="${site.url}/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%230e7c86'/%3E%3Cpath d='M13 10c0 6 14 8 14 14M27 10c0 6-14 8-14 14' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta http-equiv="refresh" content="0; url=en/index.html">
 <script>
@@ -564,4 +574,7 @@ for (const lang of ["en", "ko"]) {
 }
 writeFileSync(resolve(ROOT, "index.html"), renderRoot(), "utf8");
 count++;
+writeFileSync(resolve(ROOT, "sitemap.xml"), renderSitemap(), "utf8");
+writeFileSync(resolve(ROOT, "robots.txt"), renderRobots(), "utf8");
+writeFileSync(resolve(ROOT, "llms.txt"), renderLlmsTxt(), "utf8");
 console.log(`✓ Generated ${count} pages (en/, ko/, root).`);

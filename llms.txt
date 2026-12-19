@@ -1,0 +1,79 @@
+# Bioelectronics & Biooptics Lab (BBL)
+
+> Bioelectronics and biooptics for molecular information. 유전자 진단 및 치료 연구실 (BBL), Dept. of Nano-Bioengineering, Incheon National University, led by Prof. Youngjun Song (송영준). Spin-off: STD BioElec (https://stdbioelec.com).
+
+The lab develops electric-field-guided DNA data storage, DNA computing, on-chip DNA synthesis, molecular diagnostics, and carbon-nanotube / liquid-metal bioelectronic devices. The site is bilingual (English /en/, 한국어 /ko/). Every paper below links to its DOI; the complete list is on Google Scholar.
+
+## Main pages
+- [Home (EN)](https://bbl.stdbioelec.com/en/index.html)
+- [홈 (KO)](https://bbl.stdbioelec.com/ko/index.html)
+- [Research (EN)](https://bbl.stdbioelec.com/en/research.html): five research thrusts
+- [연구 (KO)](https://bbl.stdbioelec.com/ko/research.html)
+- [Publications (EN)](https://bbl.stdbioelec.com/en/publications.html): peer-reviewed papers and patents with DOI links
+- [논문 (KO)](https://bbl.stdbioelec.com/ko/publications.html)
+- [Teaching (EN)](https://bbl.stdbioelec.com/en/teaching.html)
+- [People (EN)](https://bbl.stdbioelec.com/en/members.html)
+- [Join & Contact (EN)](https://bbl.stdbioelec.com/en/contact.html)
+
+## Research
+- DNA Synthesis & Synthetic Biology: On-demand DNA, gene, and mRNA writing
+- DNA Data Storage: Archives that fit in a drop of liquid
+- Molecular & DNA Computing: Logic and memory made of molecules
+- Genetic Diagnosis & Therapy: Disease readout from nucleic acids
+- Enabling Platforms: AI, automation & devices that power the lab
+
+## Publications
+- [Electric field–guided random-access DNA data storage](https://doi.org/10.1126/sciadv.aee4328): Doyeon Lim, Taeseok Kang, Wonjin Lee, Zeeshan Haider, Seunghwan Noh, Minsang Yu, Xiaohua Huang, Hyuk Soo Eun, Youngjun Song. Science Advances 12(23), eaee4328 (2026). — detail: https://stdbioelec.com/papers/electric-field-guided-dna-storage.html
+- [Machine-readable nucleic acid arrays through electrostatic surface patterning](https://doi.org/10.1088/1402-4896/ae648a): Taeseok Kang, Wonjin Lee, Zeeshan Haider, Doyeon Lim, Youngjun Song. Physica Scripta 101(21), 215007 (2026).
+- [Selective on-chip DNA synthesis using electric field-assisted PCR](https://doi.org/10.1039/d5lc01200g): Doyeon Lim, Youngjun Song. Lab on a Chip 26(10), 3202–3212 (2026).
+- [Xeno nucleic acids (XNAs): advances in synthesis, diagnostics, and therapeutics](https://doi.org/10.1016/j.bioorg.2026.110000): Wonjin Lee, Taeseok Kang, Minsang Yu, Zeeshan Haider, Doyeon Lim, Youngjun Song. Bioorganic Chemistry 179, 110000 (2026).
+- [High-ratio carbon nanotube–carboxymethyl cellulose composite grid for Joule heating device](https://doi.org/10.1080/09243046.2025.2511361): Wonjin Lee, Doyeon Lim, Taeseok Kang, Changjae Lee, Seunghwan Noh, Hyuk Soo Eun, Jin Woo Lee, Youngjun Song. Advanced Composite Materials 35(2), 285–299 (2026).
+- [High-Data-Density, High-Decoding-Speed, and High-Decoding-Accuracy DNA Data Ink for Digital Preservation](https://doi.org/10.1021/acsnano.5c13665): Taeseok Kang, Doyeon Lim, Wonjin Lee, Jungwoo Kim, Xiaohua Huang, Jinchul Kim, Youngjun Song. ACS Nano 20(4), 3444–3460 (2026). — detail: https://stdbioelec.com/papers/dna-data-ink-digital-preservation.html
+- [Enzyme-free chemical DNA ligation via amine-crosslinker-mediated DNA assembly for miRNA detection](https://doi.org/10.1016/j.xcrp.2025.102867): Doyeon Lim, Zeeshan Haider, Hyojin Lim, Wonjin Lee, Taeseok Kang, Hyuk Soo Eun, Jinchul Kim, Youngjun Song. Cell Reports Physical Science 6(10), 102867 (2025). — detail: https://stdbioelec.com/papers/enzyme-free-dna-ligation-mirna.html
+- [Polymerase elongation onto patterned DNA for random-accessed DNA data storage](https://doi.org/10.1007/s13206-025-00214-1): Taeseok Kang, Doyeon Lim, Wonjin Lee, Youngjun Song. BioChip Journal 19(3), 636–648 (2025).
+- [Elastic conductive CNT/Ecoflex nanocomposites for tactile sensing](https://doi.org/10.1080/1539445x.2025.2551490): Wonjin Lee, Chan-Hyeok Lee, Taeseok Kang, Youngjun Song. Soft Materials 23(1–2), 45–54 (2025).
+- [Amine-to-Amine Deoxyribonucleic Acid Conjugation Process on Gold Surfaces for Electric Field-Assisted Hybridization](https://doi.org/10.1021/acs.langmuir.4c05258): Doyeon Lim, Seunghwan Noh, Taeseok Kang, Navchtsetseg Nergui, Hyuk Soo Eun, Youngjun Song. Langmuir 41(10), 7008-7015 (2025).
+- [Development of eutectic gallium-indium-based transparent conductive electrodes on flexible substrates for touch sensor integration](https://doi.org/10.1016/j.microrel.2024.115402): Hongseok Kim, Youngjun Song, Sung-pil Chang. Microelectronics Reliability 157, 115402 (2024).
+- [Efficient Combination Chemo-Sonodynamic Cancer Therapy Using Mitochondria-Targeting Sonosensitizer-Loaded Polysorbate-Based Micelles](https://doi.org/10.3390/ijms25063474): Hyeon Ju Kang, Quan Truong Hoang, Jun Min, Min Soo Son, Le Thi Hong Tram, Byoung Choul Kim, Youngjun Song, Min Suk Shim. International Journal of Molecular Sciences 25(6), 3474 (2024).
+- [The multiple fluorescent multi-bit DNA memory encoding system](https://doi.org/10.1016/j.nancom.2024.100497): Navchtsetseg Nergui, Jongdo Kim, Doyeon Lim, Wonjin Lee, Taeseok Kang, Sejung Kim, Min Suk Shim, Youngjun Song. Nano Communication Networks 39, 100497 (2024).
+- [Fabrication of directional carbon nanotube networks by dielectrophoresis with layer-by-layer deposition](https://doi.org/10.1109/access.2024.3364398): Jongdo Kim, Chan-Hyeok Lee, Changjae Lee, Navchtsetseg Nergui, Seunghwan Noh, Doyeon Lim, Kwang Hoon Song, Sejung Kim, Youngjun Song. IEEE Access 12, 26410–26418 (2024).
+- [Liquid metal electrodynamic accumulation microfluidics system for DNA memory and liquid biopsy](https://doi.org/10.1002/adfm.202305680): Yujin Jeong, Seunghwan Noh, Minsang Yu, Sung-pil Chang, Hyuksoo Eun, Jinchul Kim, Youngjun Song. Advanced Functional Materials 33(51) — Cover (2023).
+- [Processing DNA storage through programmable assembly in a droplet-based fluidics system](https://doi.org/10.1002/advs.202303197): Minsang Yu, Doyeon Lim, Jungwoo Kim, Youngjun Song. Advanced Science 10(32), 2303197 (2023).
+- [Structural conductive carbon nanotube nanocomposites for stretchable electronics](https://doi.org/10.1088/2053-1591/acc1c6): Jaekyeong Ahn, Seunghwan Noh, Danbi Kim, Bo-Seok Kim, Sejung Kim, Youngjun Song. Materials Research Express 10(3), 036304 (2023).
+- [Acid treatment to tune the optical properties of carbon quantum dots](https://doi.org/10.1016/j.apsusc.2022.154690): Geun-Hyeong Oh, Bo-Seok Kim, Youngjun Song, Sejung Kim. Applied Surface Science 605, 154690 (2022).
+- [Double Layer Methylcellulose Substrate-Based Wearable Touch Sensor and Display for Communication](https://doi.org/10.1021/acsaelm.2c00005): Yunsu Kim, Sung-Pil Chang, Youngjun Song. ACS Applied Electronic Materials 4(5), 2227-2237 (2022).
+- [Elastic CNT nanocomposites for Joule heating and tactic sensing devices](https://doi.org/10.1080/15376494.2020.1842950): Seunghwan Noh, Youngjun Song. Mechanics of Advanced Materials and Structures 29(13), 1874-1882 (2022).
+- [Flexible liquid metal display using 3-Aminopropyl triethoxysilane-treated light emitting diodes (LEDs) array](https://doi.org/10.1016/j.mee.2021.111677): Hongseok Kim, Sung-pil Chang, Youngjun Song. Microelectronic Engineering 253, 111677 (2022).
+- [Programmable nanoparticle patterning by droplet electrophoretic deposition](https://doi.org/10.1016/j.jmrt.2021.08.068): Doyeon Lim, Seunghwan Noh, Youngjun Song. Journal of Materials Research and Technology 14, 3150-3160 (2021).
+- [Programmable DNA-based Boolean logic microfluidic processing unit](https://doi.org/10.1021/acsnano.1c02153): Wonjin Lee, Minsang Yu, Doyeon Lim, Taeseok Kang, Youngjun Song. ACS Nano 15(7), 11644–11654 (2021).
+- [Dielectrophoretic Trapping for Nanoparticles, High-Molecule-Weight DNA, and SYBR Gold Using Polyimide-Based Printed Circuit Board](https://doi.org/10.1109/jsen.2021.3090964): Seunghwan Noh, Youngjun Song. IEEE Sensors Journal 21(17), 18451-18458 (2021).
+- [Vacuum-filtration fabrication for diverse conductive transparent cellulose electronic devices](https://doi.org/10.1007/s10570-021-03708-x): Seunghwan Noh, Huijin An, Youngjun Song. Cellulose 28(5), 3081–3096 (2021).
+- [DNA double-write / double-binding identity](https://patents.google.com/patent/US10754250B2/en): Michael J. Heller, Elaine Skowronski, Youngjun Song, John Warner, Shaochen Chen. US Patent 10,754,250 (2020).
+- [A programmable macroscale electrical field self-assembly array device for diverse thin film applications](https://doi.org/10.1016/j.jmrt.2020.06.033): Youngjun Song, Sejung Kim, Michael J. Heller. Journal of Materials Research and Technology 9(4), 8808-8819 (2020).
+- [Poly-thymine-based DNA photolithography onto electrostatic coupling substrates](https://doi.org/10.1016/j.msec.2020.110795): Youngjun Song. Materials Science & Engineering: C 111, 110795 (2020).
+- [A simple transparent electrode fabrication method by filling in Ag composites into scratch gap](https://doi.org/10.1016/j.mee.2020.111331): Seunghwan Noh, Youngjun Song. Microelectronic Engineering 228, 111331 (2020).
+- [Macro-aligned carbon Nanotube–Polymer matrix by dielectrophoresis and transferring process](https://doi.org/10.1016/j.jmrt.2020.02.082): Seunghwan Noh, Youngjun Song. Journal of Materials Research and Technology 9(3), 4550-4557 (2020).
+- [Ultrathin sub-3 nm nitrogen-doped graphene quantum dot layers coated TiO2 nanocomposites as high-performance photocatalysts](https://doi.org/10.1016/j.cplett.2018.10.058): Sejung Kim, Haeun Chang, Jae-Young Choi, Youngjun Song, Michael J. Heller. Chemical Physics Letters 714, 1-5 (2019).
+- [DNA multi-bit non-volatile memory and bit-shifting operations using addressable electrode arrays and electric-field-induced hybridization](https://doi.org/10.1038/s41467-017-02705-8): Youngjun Song, Sejung Kim, Michael J. Heller, Xiaohua Huang. Nature Communications 9(1), 281 (2018).
+- [An Implantable Transparent Conductive Film with Water Resistance and Ultrabendability for Electronic Devices](https://doi.org/10.1021/acsami.7b11801): Youngjun Song, Sejung Kim, Michael J. Heller. ACS Applied Materials & Interfaces 9(48), 42302-42312 (2017).
+- [White-light emission of blue-luminescent graphene quantum dots by europium (III) complex incorporation](https://doi.org/10.1016/j.carbon.2017.08.021): Sejung Kim, Joon Kyo Seo, Jun Hong Park, Youngjun Song, Ying Shirley Meng, Michael J. Heller. Carbon 124, 479-485 (2017).
+- [Seamless aqueous arc discharge process for producing graphitic carbon nanostructures](https://doi.org/10.1016/j.carbon.2017.04.006): Sejung Kim, Youngjun Song, Michael J. Heller. Carbon 120, 83-88 (2017).
+- [Polymorphic Architectures of Graphene Quantum Dots](https://doi.org/10.1002/adma.201701845): Sejung Kim, Youngjun Song, Michael J. Heller. Advanced Materials 29(31), 1701845 (2017).
+- [A Programmable DNA Double-Write Material: Synergy of Photolithography and Self-Assembly Nanofabrication](https://doi.org/10.1021/acsami.6b11361): Youngjun Song, Tsukasa Takahashi, Sejung Kim, Yvonne C. Heaney, John Warner, Shaochen Chen, Michael J. Heller. ACS Applied Materials & Interfaces 9(1), 22-28 (2017).
+- [Influence of MWCNTs on β-Phase PVDF and Triboelectric Properties](https://doi.org/10.1155/2017/2697382): Sejung Kim, Youngjun Song, Michael J. Heller. Journal of Nanomaterials 2017, 1-7 (2017).
+- [Controlled degrees of oxidation of nanoporous graphene filters for water purification using an aqueous arc discharge](https://doi.org/10.1016/j.carbon.2016.08.060): Sejung Kim, Youngjun Song, Stuart Ibsen, Seo-Yeon Ko, Michael J. Heller. Carbon 109, 624-631 (2016).
+- [Graphene bi- and trilayers produced by a novel aqueous arc discharge process](https://doi.org/10.1016/j.carbon.2016.02.049): Sejung Kim, Youngjun Song, Jennifer Wright, Michael J. Heller. Carbon 102, 339-345 (2016).
+- [Thin-film deposition apparatus and method using electric field](https://patents.google.com/patent/US9399826B2/en): Jin S. Heo, Hwi-yeol Park, Kyung-hoon Cho, Kyoung-hwan Choi, Se-Jung Kim, Michael J. Heller, Young-Jun Song. US Patent 9,399,826 (2016).
+- [An Electric Field Assembler System for Micro-Nanofabrication of Energy Storage Materials](https://doi.org/10.1166/jnn.2015.11422): Youngjun Song, Michael J. Heller. Journal of Nanoscience and Nanotechnology 15(11), 9287-9290 (2015).
+- [An Aqueous Single Reactor Arc Discharge Process for the Synthesis of Graphene Nanospheres](https://doi.org/10.1002/smll.201501022): Sejung Kim, Youngjun Song, Tsukasa Takahashi, Taeseok Oh, Michael J. Heller. Small 11(38), 5041-5046 (2015).
+- [Device for dielectrophoretic separation and collection of nanoparticles and DNA under high conductance conditions](https://doi.org/10.1002/elps.201400507): Youngjun Song, Avery Sonnenberg, Yvonne Heaney, Michael J. Heller. Electrophoresis 36(9-10), 1107-1114 (2015).
+- [Electric Field–Directed Assembly of Bioderivatized Nanoparticles](https://doi.org/10.1007/978-90-481-9751-4_162): Youngjun Song, Michael J. Heller. Encyclopedia of Nanotechnology, 652-662 (2012).
+
+## Profiles and related sites
+- [Google Scholar — Youngjun Song](https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/youngjun-song-8a287620/)
+- [STD BioElec (spin-off)](https://stdbioelec.com)
+
+## Contact
+- Lab: labmanager.bebo.inu@stdbioelec.com
+- Address: Dept. of Nano-Bioengineering, Incheon National University, 119 Academy-ro, Yeonsu-gu, Incheon 22012, Republic of Korea
