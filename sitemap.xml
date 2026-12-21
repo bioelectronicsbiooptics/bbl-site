@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bbl.stdbioelec.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/index.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/index.html"/>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/index.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/index.html"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/research.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/research.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/research.html"/>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/research.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/research.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/research.html"/>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/publications.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/publications.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/publications.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/publications.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/publications.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/publications.html"/>
@@ -55,7 +55,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/teaching.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/teaching.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/teaching.html"/>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/teaching.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/teaching.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/teaching.html"/>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/members.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/members.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/members.html"/>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/members.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/members.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/members.html"/>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/contact.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/contact.html"/>
@@ -95,7 +95,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/contact.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/contact.html"/>
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/en/molecular-information-engineering.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/molecular-information-engineering.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/molecular-information-engineering.html"/>
@@ -111,7 +111,7 @@
   </url>
   <url>
     <loc>https://bbl.stdbioelec.com/ko/molecular-information-engineering.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bbl.stdbioelec.com/en/molecular-information-engineering.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bbl.stdbioelec.com/ko/molecular-information-engineering.html"/>

@@ -63,7 +63,8 @@ const personPI = () => ({
   jobTitle: "Associate Professor of Nano-Bioengineering",
   email: `mailto:${site.piEmail}`,
   affiliation: { "@id": `${BASE}/#org` },
-  sameAs: [site.scholar, site.linkedin],
+  identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: "0000-0001-9423-6169", url: site.orcid },
+  sameAs: [site.scholar, site.orcid, site.linkedin],
 });
 
 export function orgJsonLd(lang, withPerson) {
@@ -245,6 +246,7 @@ ${publications.map(pubLine).join("\n")}
 
 ## Profiles and related sites
 - [Google Scholar — ${PI.name}](${site.scholar})
+- [ORCID — ${PI.name}](${site.orcid})
 - [LinkedIn](${site.linkedin})
 - [STD BioElec (spin-off)](${site.spinoff})
 

@@ -71,6 +71,7 @@ The lab develops electric-field-guided DNA data storage, DNA computing, on-chip 
 
 ## Profiles and related sites
 - [Google Scholar — Youngjun Song](https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ)
+- [ORCID — Youngjun Song](https://orcid.org/0000-0001-9423-6169)
 - [LinkedIn](https://www.linkedin.com/in/youngjun-song-8a287620/)
 - [STD BioElec (spin-off)](https://stdbioelec.com)
 
