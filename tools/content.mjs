@@ -18,6 +18,7 @@ export const site = {
   },
   url: "https://bbl.stdbioelec.com",
   scholar: "https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ",
+  orcid: "https://orcid.org/0000-0001-9423-6169",
   linkedin: "https://www.linkedin.com/in/youngjun-song-8a287620/",
   spinoff: "https://stdbioelec.com",
   piEmail: "yjunsong@inu.ac.kr",
@@ -27,6 +28,7 @@ export const site = {
   social: {
     email: "labmanager.bebo.inu@stdbioelec.com",
     scholar: "https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ",
+    orcid: "https://orcid.org/0000-0001-9423-6169",
     linkedin: "https://www.linkedin.com/in/youngjun-song-8a287620/",
     x: "#",
     github: "#",
@@ -361,6 +363,7 @@ export const members = {
       { yr: "2006–2008", en: "Samsung Electronics — Charge-Trap Flash memory", ko: "삼성전자 — Charge-Trap Flash 메모리 개발" },
     ],
     scholar: "https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ",
+    orcid: "https://orcid.org/0000-0001-9423-6169",
     linkedin: "https://www.linkedin.com/in/youngjun-song-8a287620/",
     email: "yjunsong@inu.ac.kr",
   },

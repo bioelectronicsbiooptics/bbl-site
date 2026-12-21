@@ -24,6 +24,7 @@ const I = {
   arrow: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`,
   check: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>`,
   scholar: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11v4.5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5V11M22 9v5"/></svg>`,
+  orcid: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0ZM7.37 5.42a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Zm-.75 3.1h1.5v9.06h-1.5V8.52Zm3.94 0h3.64c3.46 0 4.98 2.47 4.98 4.54 0 2.25-1.76 4.52-4.96 4.52h-3.66V8.52Zm1.5 1.4v6.26h2.03c3.1 0 3.47-2.3 3.47-3.13 0-1.67-1.07-3.13-3.57-3.13h-1.93Z"/></svg>`,
   linkedin: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0ZM3.3 8.6h3.28V21H3.3V8.6ZM9.3 8.6h3.14v1.7h.05c.44-.83 1.5-1.7 3.1-1.7 3.31 0 3.92 2.18 3.92 5.02V21h-3.28v-5.72c0-1.36-.02-3.12-1.9-3.12-1.9 0-2.19 1.48-2.19 3.02V21H9.3V8.6Z"/></svg>`,
   mail: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`,
   external: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>`,
@@ -116,6 +117,7 @@ function socialRow() {
   const items = [
     s.email ? { href: "mailto:" + s.email, icon: "mail", label: "Email" } : null,
     s.scholar ? { href: s.scholar, icon: "scholar", label: "Google Scholar", ext: true } : null,
+    s.orcid ? { href: s.orcid, icon: "orcid", label: "ORCID", ext: true } : null,
     s.linkedin ? { href: s.linkedin, icon: "linkedin", label: "LinkedIn", ext: true } : null,
     s.x ? { href: s.x, icon: "x", label: "X", ext: true } : null,
     s.github ? { href: s.github, icon: "github", label: "GitHub", ext: true } : null,
@@ -143,6 +145,7 @@ function footer(lang) {
     <div><h5>${u.footer.explore}</h5><ul>${explore}</ul></div>
     <div><h5>${u.footer.connect}</h5><ul>
       <li><a href="${site.scholar}" target="_blank" rel="noopener">Google Scholar</a></li>
+      <li><a href="${site.orcid}" target="_blank" rel="noopener">ORCID</a></li>
       <li><a href="${site.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="${site.spinoff}" target="_blank" rel="noopener">STD BioElec ${I.external}</a></li>
     </ul></div>
@@ -353,6 +356,7 @@ function renderMembers(lang) {
     </div>
     <div class="member__links" style="margin-top:22px">
       <a href="${pi.scholar}" target="_blank" rel="noopener" aria-label="Scholar">${I.scholar}</a>
+      <a href="${pi.orcid}" target="_blank" rel="noopener" aria-label="ORCID">${I.orcid}</a>
       <a href="${pi.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${I.linkedin}</a>
       <a href="mailto:${pi.email}" aria-label="Email">${I.mail}</a>
     </div>
@@ -453,6 +457,7 @@ function renderContact(lang) {
         <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px">
           <a class="btn btn--primary" href="mailto:${site.labEmail}">${I.mail} ${u.cta.contact}</a>
           <a class="btn btn--ghost" href="${site.scholar}" target="_blank" rel="noopener">${I.scholar} ${u.cta.scholar}</a>
+          <a class="btn btn--ghost" href="${site.orcid}" target="_blank" rel="noopener">${I.orcid} ORCID</a>
         </div>
       </div>
     </div>
